@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Secrets: never commit your Hugging Face token
+.env
+.streamlit/secrets.toml
+
+.DS_Store
+.idea/
+.vscode/
